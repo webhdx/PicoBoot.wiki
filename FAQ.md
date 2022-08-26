@@ -20,7 +20,7 @@ Sorry. I do not take reponsibility for any damage done by installing this modchi
 
 ### Can I use other RP2040 boards?
 
-Yes, go for it. Just respect the [license agreements](LICENSE) and don't expect me to provide any support for your board. PicoBoot only supports official Raspberry Pi Pico module at the moment.
+Yes, go for it. Just respect the [license agreements](../../LICENSE) and don't expect me to provide any support for your board. PicoBoot only supports official Raspberry Pi Pico module at the moment.
 
 ### Will it work if I have XenoGC installed?
 
