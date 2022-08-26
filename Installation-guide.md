@@ -28,3 +28,4 @@ Format your SD card to FAT32 or exFAT. Download the latest Swiss release from [h
 * Install PicoBoot on the fan assembly, behind front controller plate. Any other location like Serial Port 1 slot is not recommended and won't work reliably.
 * Use only official Raspberry Pi Pico/Pico W boards. Alternative boards are not supported.
 * Pay attention to the wires you're using! 26 AWG stranded silicone wires are my best recommendation. This is very important and using wrong type of cables caused many people to pull their hair out.
+* To remove the heatsink easily, run the console for 10-15 minutes. Once it's heated up, the heatsink should come off without using excessive force. You can twist it back and forth a few times to make thermal pads loosen up. Do not use ANY prying tools. Use your hands and be gentle. Be careful to not knock off any components from the board, especially DA15 which seems to be often ripped during heatsink removal. 
