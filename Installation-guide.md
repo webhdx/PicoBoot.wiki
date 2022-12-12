@@ -6,7 +6,7 @@ There are a lot of botched installation pictures all over the internet. It becam
 
 You obviously need a soldering iron, soldering wire, flux and 26-28 AWG wires. I recommend T12 soldering station ([Amazon](https://amzn.to/3bgBbOW), [AliExpress](https://s.click.aliexpress.com/e/_DEiTBWJ)).
 
-* Raspberry Pi Pico ([Amazon](https://amzn.to/3JbIsMw), [AliExpress](https://s.click.aliexpress.com/e/_DkGpnTv) get green one it uses official layout)
+* Raspberry Pi Pico ([Amazon](https://amzn.to/3JbIsMw), [AliExpress](https://s.click.aliexpress.com/e/_DkGpnTv) get green one, it uses the official layout)
 * SD Gecko/WiiSD ([Amazon](https://amzn.to/3cPCEMs), [AliExpress](https://s.click.aliexpress.com/e/_Dm43n6J)) or SD2SP2 ([Amazon](https://amzn.to/3I1cCSl), [AliExpress](https://amzn.to/3PNamBe))
 * FAT32 or exFAT formatted SD card
 * Good quality wires, 26-28 AWG ([Amazon](https://amzn.to/3w6jvwQ), [AliExpress](https://s.click.aliexpress.com/e/_DldVJQr))
