@@ -1,3 +1,6 @@
+> [!WARNING]  
+> View current version of this page on [support.webhdx.dev](https://support.webhdx.dev/gc/picoboot/installation-guide). Information presented on this page might be outdated.
+
 ## 0. Word of caution
 
 There are a lot of botched installation pictures all over the internet. It became ridiculous at that point. Please don't attempt the installation until you have enough soldering experience. You won't be able to magically do it after watching one video on YouTube. It requires actual practice! Try on some scrap electronics first.
