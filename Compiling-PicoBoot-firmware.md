@@ -1,3 +1,6 @@
+> [!WARNING]  
+> View current version of this page on [support.webhdx.dev](https://support.webhdx.dev/gc/picoboot/compiling-firmware). Information presented on this page might be outdated.
+
 ❗ Make sure your Raspberry Pi Pico build environment is set up on your machine.
 
 Build Makefile and all required build scripts:
