@@ -1,3 +1,6 @@
+> [!WARNING]  
+> View current version of this page on [support.webhdx.dev](https://support.webhdx.dev/gc/picoboot/troubleshooting). Information presented on this page might be outdated.
+
 ## My console boots to vanilla GC menu
 
 In most cases this suggests there are issues with your SD card setup. Many people experienced this with SD2SP2 adapters which are very often terrible quality. I suggest trying different SD2SP2 adapter, preferably sideloading one (so called "GB Player compatible") which are, in my experience, more reliable. Getting one of memory card form factor adapters (SD Gecko, WiiSD) is also a good idea. These adapters pretty much always work. Also this is the adapter you want to get if you are using DOL-101 model.
