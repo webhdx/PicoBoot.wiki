@@ -1,3 +1,6 @@
+> [!WARNING]  
+> View current version of this page on [support.webhdx.dev](https://support.webhdx.dev/gc/picoboot/update-picoboot). Information presented on this page might be outdated.
+
 ❗ In order to update PicoBoot you need a microUSB cable and physical access to the Raspberry Pico board inside your console. 
 
 1. Grab the latest `picoboot.uf` file from [Releases page](https://github.com/webhdx/PicoBoot/releases/latest)
